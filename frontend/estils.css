@@ -1,0 +1,73 @@
+
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f2f2f2;
+  color: #222;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+  background-color: #24527a;
+  color: white;
+}
+
+main {
+  width: 900px;
+  margin: 20px auto;
+  padding: 20px;
+  background-color: white;
+}
+
+.caja-login {
+  width: 350px;
+  margin-top: 60px;
+}
+
+label {
+  display: block;
+  margin-bottom: 5px;
+}
+
+input,select {
+  width: 100%;
+  padding: 8px;
+  font-size: 16px;
+}
+
+form input {
+  margin-bottom: 15px;
+}
+
+button {
+  padding: 8px 15px;
+  font-size: 16px;
+  border: 1px solid #24527a;
+  background-color: white;
+  color: #24527a;
+  cursor: pointer;
+}
+
+table {
+  width: 100%;
+  margin-top: 15px;
+  border-collapse: collapse;
+}
+
+th,td {
+  padding: 10px;
+  border-bottom: 1px solid #ccc;
+  text-align: left;
+}
+
+.error {
+  color: #b00020;
+}
+
+.correcto {
+  color: #1b6e2c;
+}

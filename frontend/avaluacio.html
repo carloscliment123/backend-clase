@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Evaluación</title>
+  <link rel="stylesheet" href="estils.css">
+</head>
+<body>
+  <header>
+    <span id="nombre"></span>
+    <button id="cerrar">Cerrar sesión</button>
+  </header>
+
+  <main>
+    <h1>Evaluación</h1>
+
+    <label for="alumnos">Alumno</label>
+    <select id="alumnos">
+      <option value="">Elige un alumno</option>
+    </select>
+
+    <p id="mensaje"></p>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Módulo</th>
+          <th>Nota</th>
+          <th>Comentario</th>
+          <th></th>
+        </tr>
+      </thead>
+      <tbody id="filas"></tbody>
+    </table>
+  </main>
+
+  <script src="comu.js"></script>
+  <script src="avaluacio.js"></script>
+</body>
+</html>
